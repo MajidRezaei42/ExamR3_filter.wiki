@@ -40,14 +40,6 @@ Handle variable buffer sizes | ✅ Dynamic realloc()
 Error handling | ✅ perror("Error") + return 1
 Argument validation | ✅ Check argc and empty string
 
-
-<hr>
-<h2>👨‍💻 Author</h2>
-<p><strong>arezaei</strong> - 42 Luxembourg</p>
-<hr>
-<h2>📄 License</h2>
-<p>This project is part of the 42 school curriculum.</p></body></html># Welcome to the ExamR3_filter Wiki!
-
 This wiki provides comprehensive documentation for the **filter** program, a 42 school exam exercise.
 
 ## 📖 Table of Contents
