@@ -2,11 +2,11 @@
 <p>This wiki provides comprehensive documentation for the <strong>filter</strong> program, a 42 school exam exercise.</p>
 <h2>📖 Table of Contents</h2>
 <ul>
-<li><a href="https://claude.ai/chat/Home">Home</a> - You are here</li>
-<li><a href="https://claude.ai/chat/Algorithm">Algorithm</a> - How the program works</li>
-<li><a href="https://claude.ai/chat/Functions">Functions</a> - Function-by-function breakdown</li>
-<li><a href="https://claude.ai/chat/Understanding-the-Code">Understanding the Code</a> - Deep dive into key concepts</li>
-<li><a href="https://claude.ai/chat/Testing">Testing</a> - Test cases and validation</li>
+<li><a href="https://github.com/MajidRezaei42/ExamR3_filter/wiki">Home</a> - You are here</li>
+<li><a href="https://github.com/MajidRezaei42/ExamR3_filter/wiki/Algorithm">Algorithm</a> - How the program works</li>
+<li><a href="https://github.com/MajidRezaei42/ExamR3_filter/wiki/Functions">Functions</a> - Function-by-function breakdown</li>
+<li><a href="https://github.com/MajidRezaei42/ExamR3_filter/wiki/Understanding-the-Code">Understanding the Code</a> - Deep dive into key concepts</li>
+<li><a href="https://github.com/MajidRezaei42/ExamR3_filter/wiki/Testing">Testing</a> - Test cases and validation</li>
 </ul>
 <hr>
 <h2>🎯 Project Overview</h2>
