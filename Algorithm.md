@@ -474,4 +474,4 @@ Output: "**a"
 
 ---
 
-## Next: [[Functions](https://claude.ai/chat/Functions)](Functions)
+## Next: [[Functions](https://github.com/MajidRezaei42/ExamR3_filter/wiki/Functions)](Functions)
